@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
       "lastSolvedAt": "2026-12-28T13:59:51.964Z"
+    },
+    "Q0.271": {
+      "questionId": "Q0.271",
+      "title": "Print Duplicate Characters in String",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
+      "lastSolvedAt": "2026-12-28T15:08:08.343Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-28T13:59:51.964Z"
+  "lastSynced": "2026-12-28T15:08:08.343Z"
 }
